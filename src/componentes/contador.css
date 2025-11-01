@@ -1,0 +1,9 @@
+.Contador{
+    background-color: black;
+    border-radius: 40px;
+    opacity: 0.5;
+}
+
+#Clicker:hover{
+    opacity: 50;
+}
